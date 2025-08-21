@@ -1,107 +1,163 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rammetto+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Rammetto+One&display=swap");
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Poppins", sans-serif !important;
+  font-family: "Poppins", sans-serif;
 }
 
 body {
-  background: #001f3f !important;
-  color: #d9d9d9 !important;
+  background: #333333;
+  color: #fff;
+  line-height: 1.6;
 }
 
+/* Navigation */
 nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0.4rem;
+  padding: 0.8rem 1.2rem;
 }
+
+/* Hero Section */
 .hero-container {
-  p {
-    font-family: "Rammetto One", sans-serif;
-    text-align: center;
-  }
-  div {
-    text-align: center;
-    margin-top: 0.6rem;
-
-    button {
-      padding: 6px 27px;
-      font-weight: bold;
-      color: #d9d9d9;
-      background: transparent;
-      border: 2px solid #d9d9d9;
-      border-radius: 5px;
-    }
-  }
+  text-align: center;
+  padding: 2rem 1rem;
 }
 
-.line {
-  max-width: 70px;
-}
-
-.rate-container {
-  margin: 15px;
-  margin-top: 10rem;
-
-  > div {
-    margin-bottom: 1.2rem;
-  }
-
-  .rate1 {
-    text-align: center;
-    p {
-      text-align: center;
-      padding: 1rem;
-      font-weight: bold;
-      font-size: 18px;
-    }
-  }
-}
-
-.cars-container {
-  margin: 15px;
-  margin-top: 5rem;
-}
-
-.car-details {
-  border: 1px solid #d9d9d9;
-  border-radius: 5px;
-  display: flex;
-  justify-content: space-between;
-  padding: 10px;
-
-  p {
-    font-size: 20px;
-  }
-}
-
-.car1 {
+.hero-container h1 {
+  font-family: "Rammetto One", sans-serif;
+  font-size: 2.5rem;
+  color: #ffc300;
   margin-bottom: 1rem;
 }
 
-.why-choose-us {
-  margin: 15px;
-  margin-top: 4rem;
+.hero-container button {
+  padding: 10px 30px;
+  font-weight: 600;
+  color: #001f3f;
+  background-color: #ffc300;
+  border: none;
+  border-radius: 6px;
+  transition: background 0.3s ease;
 }
 
+.hero-container button:hover {
+  background-color: #e0b200;
+}
+
+/* Section Headings */
+.line {
+  max-width: 80px;
+  height: 3px;
+  background-color: #ffc300;
+  margin: 0.5rem auto;
+}
+
+/* Rate Section */
+.rate-container {
+  margin: 3rem 1rem;
+}
+
+.rate-container h3 {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #ffc300;
+  margin-bottom: 1rem;
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  overflow-x: auto;
+}
+
+th, td {
+  border: 1px solid #444;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background-color: #001f3f;
+  color: #f0f0f0;
+  font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #666;
+}
+
+tbody tr:hover {
+  background-color: #777;
+}
+
+/* Cars Section */
+.cars-container {
+  margin: 3rem 1rem;
+}
+
+.car1 {
+  margin-bottom: 2rem;
+}
+
+/* Why Choose Us */
+.why-choose-us,
 .service {
-  margin: 15px;
-  margin-top: 4rem;
+  margin: 3rem 1rem;
 }
 
+.why-choose-us h4,
+.service h4 {
+  text-align: center;
+  font-size: 1.6rem;
+  color: #ffc300;
+}
+
+/* Contact Section */
 .contact {
   display: flex;
-  gap: 0.5rem;
   align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
 }
 
-footer{
+/* Footer */
+footer {
   text-align: center;
-  background-color: #D9D9D9;
-  color: #001F3F;
-  
+  background-color: #d9d9d9;
+  color: #001f3f;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
 
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-container h1 {
+    font-size: 2rem;
+  }
+
+  .hero-container button {
+    width: 80%;
+    font-size: 1rem;
+  }
+
+  table {
+    font-size: 0.9rem;
+  }
+
+  th, td {
+    padding: 8px;
+  }
+
+  .rate-container h3,
+  .why-choose-us h4,
+  .service h4 {
+    font-size: 1.4rem;
+  }
 }
